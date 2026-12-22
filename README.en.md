@@ -14,7 +14,7 @@ I am a full stack developer and the founder of [Almacená](https://almacena.com.
 
 **[Almacená](https://almacena.com.ar)**, in production. A till that charges offline, stock, customer accounts and online stores for small shops. Node.js, Fastify, PostgreSQL, Prisma, Next.js and TypeScript. Closed source.
 
-**Obra Social Almedin**, open source. Medical appointments with portals for administrators, members and specialists. If two people ask for the same slot at once, the database accepts one. Java 17, Quarkus 3, hexagonal architecture, PostgreSQL and React. [Backend](https://github.com/nicolasjitorres/obra-social-almedin-v2-backend) · [Frontend](https://github.com/nicolasjitorres/obra-social-almedin-v2-frontend)
+**Obra Social Almedin**, open source. Medical appointments with portals for administrators, members and specialists. If two people ask for the same slot at once, the database accepts one. Java 17, Quarkus 3, hexagonal architecture, PostgreSQL and React. [Demo](https://almedin.nicolastorres.dev) · [Backend](https://github.com/nicolasjitorres/obra-social-almedin-v2-backend) · [Frontend](https://github.com/nicolasjitorres/obra-social-almedin-v2-frontend)
 
 **[Mapeá](https://mapea.com.ar)**, personal project, with the server off for now. A map to report potholes, broken street lights and rubbish in La Banda, Santiago del Estero, without an account. TypeScript, Fastify, PostgreSQL with PostGIS and Next.js.
 
